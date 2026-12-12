@@ -1,45 +1,182 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Zihan Cheng</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zihan Cheng | Quantum Information &amp; Many-Body Physics</title>
+  <meta name="description" content="Zihan Cheng, postdoctoral fellow at the National University of Singapore. Research on quantum measurement, mixed-state phases, circuit simulation and quantum error correction.">
   <link rel="stylesheet" href="style.css">
+  <script src="homepage.js" defer></script>
 </head>
-<body>
-  <div class="container">
-    <header>
-      <h1>Zihan Cheng</h1>
-      <p>Quantum Information · Condensed Matter</p>
-      <nav>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#top" aria-label="Zihan Cheng, home">
+        <svg aria-hidden="true" viewBox="0 0 48 48" stroke-width="2">
+          <ellipse cx="24" cy="24" rx="21" ry="8" transform="rotate(-45 24 24)"/>
+          <ellipse cx="24" cy="24" rx="21" ry="8" transform="rotate(15 24 24)"/>
+          <ellipse cx="24" cy="24" rx="21" ry="8" transform="rotate(75 24 24)"/>
+          <circle cx="24" cy="24" r="2" fill="currentColor"/>
+        </svg>
+        ZC
+      </a>
+      <nav aria-label="Main">
         <a href="#research">Research</a>
         <a href="#publications">Publications</a>
-        <a href="cv.pdf">CV</a>
-        <a href="#contact">Contact</a>
+        <a href="#background">Background</a>
       </nav>
-    </header>
+      <button id="theme" hidden type="button" aria-label="Dark mode" aria-pressed="false">
+        <svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></svg>
+        <svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+      </button>
+    </div>
+  </header>
+  <main id="main">
+    <div class="hero">
+      <div class="wrap intro">
+        <div class="bio">
+          <p class="eyebrow">Quantum information &amp; many-body physics</p>
+          <h1>Zihan Cheng</h1>
+          <p class="position">Postdoctoral Fellow <span>·</span> National University of Singapore</p>
+          <p class="summary">I study how measurement and dissipation shape entanglement in quantum systems far from equilibrium. My work connects this physics to quantum circuit simulation and error correction.</p>
+          <div class="profiles">
+            <a class="primary" href="https://scholar.google.com/citations?user=RYz6LMQAAAAJ">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m1 9 11-5 11 5-11 5zM5 11v6q7 5 14 0v-6m3-1v7"/></svg>
+              Google Scholar
+            </a>
+            <a href="https://github.com/zihancheng97">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.79-.25.79-.56v-2.16c-3.23.7-3.91-1.38-3.91-1.38-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.78 1.2 1.78 1.2 1.03 1.78 2.71 1.27 3.37.97.1-.75.4-1.26.74-1.55-2.58-.3-5.29-1.3-5.29-5.75 0-1.27.46-2.31 1.2-3.12-.12-.3-.52-1.48.11-3.08 0 0 .98-.31 3.2 1.19a11 11 0 0 1 5.82 0c2.22-1.5 3.2-1.19 3.2-1.19.63 1.6.23 2.78.11 3.08.75.81 1.2 1.85 1.2 3.12 0 4.46-2.72 5.45-5.31 5.74.42.36.79 1.07.79 2.16v3.18c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+        <div class="art" aria-hidden="true">
+          <canvas width="1500" height="1260"></canvas>
+        </div>
+      </div>
+    </div>
 
-    <section id="research">
+    <section id="research" class="wrap">
       <h2>Research</h2>
-      <p>I study nonequilibrium quantum many-body systems through the lens of quantum information and condensed matter theory, focusing on topics such as ...</p>
+      <div class="themes">
+        <article>
+          <svg aria-hidden="true" viewBox="0 0 48 40">
+            <path d="M2 20Q8 0 14 20T26 20 38 20Q41 11 46 16M2 20Q8 40 14 20T26 20 38 20Q41 29 46 24"/>
+            <path stroke-dasharray="2 4" d="M24 2v36"/>
+          </svg>
+          <h3>Measurement &amp; dynamics</h3>
+          <p>When we measure part of a quantum system, what happens to the rest? I study how measurement and dissipation drive phase transitions far from equilibrium.</p>
+        </article>
+        <article>
+          <svg aria-hidden="true" viewBox="0 0 48 40">
+            <path d="m3 12 21-10 21 10-21 10zM3 20l21 10 21-10M3 28l21 10 21-10"/>
+            <path stroke-dasharray="2 4" d="M24 2v20M13 7l21 10m-21 0L34 7"/>
+          </svg>
+          <h3>Mixed-state phases</h3>
+          <p>Two states can look alike in an experiment yet have different symmetries. I ask how many copies of a mixed state we need to detect strong-to-weak symmetry breaking.</p>
+        </article>
+        <article>
+          <svg aria-hidden="true" viewBox="0 0 48 40">
+            <path d="M2 7h44M2 20h6m10 0h28M2 33h28m10 0h6M13 7v8m22-8v21"/>
+            <rect x="8" y="15" width="10" height="10"/><circle cx="35" cy="33" r="5"/>
+            <g fill="currentColor"><circle cx="13" cy="7" r="2"/><circle cx="35" cy="7" r="2"/></g>
+          </svg>
+          <h3>Circuits &amp; error correction</h3>
+          <p>I develop classical algorithms for simulating noisy quantum circuits. I also study how coherent errors and syndrome measurements act on encoded qubits.</p>
+        </article>
+      </div>
     </section>
 
-    <section id="publications">
-      <h2>Selected Publications</h2>
-      <ul>
-        <li><b>Title</b> – Author list, Journal (Year). [<a href="LINK">arXiv</a>]</li>
-        <!-- Add more as needed -->
+    <section id="publications" class="wrap">
+      <h2>Selected publications</h2>
+      <ul class="papers" role="list">
+        <li>
+          <time datetime="2026">2026</time>
+          <div>
+            <h3><a href="https://arxiv.org/abs/2606.08756">Quantum resource localizability transitions in deep thermalization</a></h3>
+            <p>Xiaozhou Feng, Chang Liu, <strong>Zihan Cheng</strong>, Wen Wei Ho, and Matteo Ippoliti</p>
+            <p class="source">Preprint <a href="https://arxiv.org/abs/2606.08756">arXiv:2606.08756</a></p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026">2026</time>
+          <div>
+            <h3><a href="https://journals.aps.org/prb/abstract/10.1103/msyr-c9yl">Simulation of bilayer Hamiltonians based on monitored quantum trajectories</a></h3>
+            <p>Yuan Xue, <strong>Zihan Cheng</strong>, and Matteo Ippoliti</p>
+            <p class="source">Physical Review B 113, 094312 <a href="https://arxiv.org/abs/2509.13440">arXiv:2509.13440</a></p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2025">2025</time>
+          <div>
+            <h3><a href="https://journals.aps.org/prl/abstract/10.1103/1xzd-g9s5">Hardness of Observing Strong-to-Weak Symmetry Breaking</a></h3>
+            <p>Xiaozhou Feng*, <strong>Zihan Cheng</strong>*, and Matteo Ippoliti</p>
+            <p class="source">Physical Review Letters 135, 200402 <a href="https://arxiv.org/abs/2504.12233">arXiv:2504.12233</a></p>
+            <p class="note">* Equal contribution</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2025">2025</time>
+          <div>
+            <h3><a href="https://journals.aps.org/prxquantum/abstract/10.1103/bnld-2chd">Emergent Unitary Designs for Encoded Qubits from Coherent Errors and Syndrome Measurements</a></h3>
+            <p><strong>Zihan Cheng</strong>, Eric Huang, Vedika Khemani, Michael J. Gullans, and Matteo Ippoliti</p>
+            <p class="source">PRX Quantum 6, 030333 <a href="https://arxiv.org/abs/2412.04414">arXiv:2412.04414</a></p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2025">2025</time>
+          <div>
+            <h3><a href="https://journals.aps.org/prl/abstract/10.1103/7p1r-r2p6">Pseudoentanglement from Tensor Networks</a></h3>
+            <p><strong>Zihan Cheng</strong>, Xiaozhou Feng, and Matteo Ippoliti</p>
+            <p class="source">Physical Review Letters 135, 020403 <a href="https://arxiv.org/abs/2410.02758">arXiv:2410.02758</a></p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2023">2023</time>
+          <div>
+            <h3><a href="https://journals.aps.org/prxquantum/abstract/10.1103/PRXQuantum.4.040326">Efficient Sampling of Noisy Shallow Circuits via Monitored Unraveling</a></h3>
+            <p><strong>Zihan Cheng</strong> and Matteo Ippoliti</p>
+            <p class="source">PRX Quantum 4, 040326 <a href="https://arxiv.org/abs/2306.16455">arXiv:2306.16455</a></p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2023">2023</time>
+          <div>
+            <h3><a href="https://www.nature.com/articles/s41567-023-02199-w">Characterizing a non-equilibrium phase transition on a quantum computer</a></h3>
+            <p>Eli Chertkov, <strong>Zihan Cheng</strong>, Andrew C. Potter, et al.</p>
+            <p class="source">Nature Physics 19, 1799–1804 <a href="https://arxiv.org/abs/2209.12889">arXiv:2209.12889</a></p>
+            <p class="note">I performed numerical simulations for this collaboration with Quantinuum.</p>
+          </div>
+        </li>
       </ul>
+      <a class="more" href="https://scholar.google.com/citations?user=RYz6LMQAAAAJ">All publications on Google Scholar</a>
     </section>
 
-    <section id="contact">
-      <h2>Contact</h2>
-      <p>Email: <a href="mailto:youremail@domain.com">youremail@domain.com</a></p>
-      <p>GitHub: <a href="https://github.com/yourusername">yourusername</a></p>
+    <section id="background" class="wrap">
+      <h2>Background</h2>
+      <div class="history">
+        <h3>Academic positions &amp; education</h3>
+        <dl>
+          <dt>2025–present</dt>
+          <dd>Postdoctoral Fellow, National University of Singapore<span>Working with Wen Wei Ho</span></dd>
+          <dt>2025</dt>
+          <dd>PhD in Physics, The University of Texas at Austin<span>Advised by Matteo Ippoliti and Andrew C. Potter</span></dd>
+          <dt>2019</dt>
+          <dd>BSc in Physics, ShanghaiTech University<span>Advised by Youqi Ke</span></dd>
+        </dl>
+        <h3>Selected honors</h3>
+        <dl>
+          <dt>2025</dt>
+          <dd>Outstanding Dissertation in Physics Award<span>UT Austin</span></dd>
+          <dt>2023</dt>
+          <dd>Dr. Byron P. Leonard Memorial Endowed Presidential Fellowship<span>UT Austin</span></dd>
+        </dl>
+      </div>
     </section>
-
-    <footer>
-      <p>© 2025 Zihan Cheng</p>
-    </footer>
-  </div>
+  </main>
+  <footer>
+    <div class="wrap">© Zihan Cheng <a href="#top">Back to top</a></div>
+  </footer>
 </body>
 </html>
